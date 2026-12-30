@@ -6,6 +6,20 @@
 
 [下載 ZIP](https://github.com/Josh404DR/visual-value/archive/refs/heads/main.zip) · [參與開發](CONTRIBUTING.md) · [提問與建議](https://github.com/Josh404DR/visual-value/issues)
 
+## 從參考圖延伸設計
+
+- **Reference Match** — 貼近參考風格，預設 1 張，比較時 2 張
+- **Creative Exploration** — 探索 8 種風格，每款獨立出圖
+- **Campaign Series** — 延伸選定風格，預設 6 張，常見為 6–12 張
+
+> $visual-value 第一張是商品，第二張參考它的逆光。做 8 款 IG 貼文，用繁中回覆，圖上用印尼文。
+
+> 結合第 3 款的光線和第 7 款的字體，做 4 張限動。
+
+**可以問客戶**
+
+這次想讓誰看到？希望他們看完做什麼？請提供商品照、參考圖和喜歡的細節，並註明平台、尺寸、張數、文案語言、必用素材與禁用元素。
+
 ## 第一次使用
 
 下載 ZIP 並解壓縮，或執行以下指令。

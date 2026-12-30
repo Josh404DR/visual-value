@@ -6,6 +6,20 @@
 
 [ZIP をダウンロード](https://github.com/Josh404DR/visual-value/archive/refs/heads/main.zip) · [開発に参加](CONTRIBUTING.md) · [質問・提案](https://github.com/Josh404DR/visual-value/issues)
 
+## 参考画像からデザインを展開する
+
+- **Reference Match** — 参考の雰囲気に合わせて通常は1枚、比較用なら2枚
+- **Creative Exploration** — 8種類のスタイルを個別の画像で提案
+- **Campaign Series** — 選んだスタイルで指定がなければ6枚、通常は6–12枚
+
+> $visual-value 1枚目が商品です。2枚目の逆光を参考に、Instagram投稿用に8案作ってください。返信は日本語、画像の見出しは英語でお願いします。
+
+> 3番の光と7番の書体を組み合わせて、ストーリーズ用に4枚作ってください。
+
+**クライアントへの質問例**
+
+誰に届け、どんな行動を促したいですか？商品写真と参考画像、気に入った点、掲載先、サイズ、枚数、コピーの言語、必須素材、避けたい表現を教えてください。
+
 ## はじめに
 
 ZIP をダウンロードして展開するか、次のコマンドを実行します。
