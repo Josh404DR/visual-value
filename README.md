@@ -1,5 +1,7 @@
 # Visual Value
 
+**繁體中文** · [English](README.en.md) · [Bahasa Indonesia](README.id.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 一套給品牌顧問、設計師和行銷團隊使用的開源 Codex Skills。從客戶提供的素材整理品牌規範，規劃系列內容，並可透過 Canva MCP 製作與檢查設計。
 
 [下載 ZIP](https://github.com/Josh404DR/visual-value/archive/refs/heads/main.zip) · [參與開發](CONTRIBUTING.md) · [提問與建議](https://github.com/Josh404DR/visual-value/issues)
@@ -23,7 +25,7 @@ cd visual-value
 
 > $visual-value 建立客戶 oak-room，產業是室內設計。客群是小宅屋主，想傳達動線流暢。請建立品牌檔案，標出還需要我提供哪些資料。
 
-把可用照片放在 clients/oak-room/assets/，參考作品放在 references/。接著可以這樣要求：
+把可用照片放在 `clients/oak-room/assets/`，參考作品放在 `clients/oak-room/references/`。接著可以這樣要求：
 
 > $visual-value 分析 oak-room 的參考作品，把觀察和已確認的規範分開。提出兩個視覺方向，說明各自的取捨。
 
