@@ -4,6 +4,8 @@ description: Create and deliver actual promotional images from product photos, b
 ---
 
 ## Deliver images first
+“幫我想” with product context is enough to start. Use the latest selected source, ask if multiple products are ambiguous, and deliver images without a planning preamble. Do not ask about Canva for standard image exports. If editable output or Canva is requested, read ../canva-delivery/SKILL.md and follow its connection flow. A flat preview does not satisfy an editable request.
+
 Honor explicit counts, dimensions, tools and review checkpoints. For a product photo plus a general promotion request, produce two separate portrait 4:5 social images by default. Do not stop at a plan, prompt or contact sheet. For copy, strategy or critique only, respect that scope and skip rendering.
 
 ## Inspect and protect the product

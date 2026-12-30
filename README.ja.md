@@ -15,6 +15,8 @@ git clone https://github.com/Josh404DR/visual-value.git
 cd visual-value
 ```
 
+商品写真を添えて「考えて」と伝えると、画像制作を優先します。必要な情報が足りないときだけ質問します。編集可能なデザインが必要になったら Canva に接続します。
+
 `AGENTS.md` があるプロジェクトのルートフォルダーを Codex で開きます。次の例は、クライアントの資料や Canva アカウントがなくても試せます。
 
 > $visual-value examples/print-club.md の架空ブランドを使って、SNS 用の画像を3枚企画してください。各画像の見出し、構図、撮影リスト、不足している情報をまとめてください。まだ画像は作成しないでください。

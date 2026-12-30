@@ -15,6 +15,8 @@ git clone https://github.com/Josh404DR/visual-value.git
 cd visual-value
 ```
 
+Attach a product photo and say “Come up with something.” Expect images first and questions only when essential. Connect Canva when you need editable designs.
+
 Open the project folder containing `AGENTS.md` in Codex. Try this prompt without client files or a Canva account.
 
 > $visual-value Use the fictional brand in examples/print-club.md to plan three social graphics. Give each a headline, composition and shot list. Flag missing information. Don't create the graphics yet.

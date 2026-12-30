@@ -15,6 +15,8 @@ git clone https://github.com/Josh404DR/visual-value.git
 cd visual-value
 ```
 
+Lampirkan foto produk dan katakan “Bantu carikan ide.” Gambar dibuat langsung. Pertanyaan hanya diajukan jika informasi penting kurang. Hubungkan Canva saat perlu desain yang bisa diedit.
+
 Buka folder proyek yang berisi `AGENTS.md` di Codex. Coba perintah ini tanpa data klien atau akun Canva.
 
 > $visual-value Gunakan merek fiktif di examples/print-club.md untuk merencanakan tiga konten visual. Tuliskan judul, komposisi, daftar foto yang diperlukan, dan informasi yang belum tersedia untuk setiap konten. Jangan buat gambarnya dulu.

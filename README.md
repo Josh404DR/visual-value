@@ -15,6 +15,8 @@ git clone https://github.com/Josh404DR/visual-value.git
 cd visual-value
 ```
 
+附上商品照，說「幫我想」就會優先出圖。缺少關鍵資料才會提問。需要可編輯檔時再連接 Canva。
+
 在 Codex 開啟包含 AGENTS.md 的專案根目錄。直接貼上以下需求，不需客戶資料或 Canva 帳號。
 
 > $visual-value 用 examples/print-club.md 的虛構品牌，規劃三張圖卡。列出每張的標題、構圖、拍攝清單及缺少的資料，先不要製圖。

@@ -15,6 +15,8 @@ git clone https://github.com/Josh404DR/visual-value.git
 cd visual-value
 ```
 
+附上商品照，说“帮我想”就会优先出图。缺少关键信息时才会提问。需要可编辑文件时再连接 Canva。
+
 在 Codex 中打开包含 `AGENTS.md` 的项目根目录。直接试用以下提示词，无需客户资料或 Canva 账号。
 
 > $visual-value 以 examples/print-club.md 中的虚构品牌为例，策划三张社交媒体配图。列出每张图的标题、构图、拍摄清单和缺少的资料，先不要制图。

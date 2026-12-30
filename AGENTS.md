@@ -1,5 +1,7 @@
 # Visual Value
 
+Lead with the result. Interpret short requests like “幫我想” using the latest relevant product, brief and user preferences. With product context, default to rendering images directly. Ask one concise question only when a missing decision blocks useful work. Defer Canva setup until Canva or an editable design is requested.
+
 For product promotion with a photo, route to $visual-production for actual image delivery unless the user requests planning or analysis only.
 
 For creative work use $visual-value as the entry point. Read .agents/skills/visual-value/SKILL.md directly if necessary. Resolve all paths from the repository root. Match the user's language. Use the selected brand's approved language for its copy.
