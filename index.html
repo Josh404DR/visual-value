@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visual Value · 海報工作室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f8f5;color:#20221e;font:15px system-ui,sans-serif}
+header,footer,.pair{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{padding:16px 4%;border-bottom:1px solid #ccc}
+strong{font:bold 27px Georgia;letter-spacing:-1.4px}strong:before{content:"◒";color:#e34c2b;margin-right:9px}
+main{display:grid;grid-template-columns: minmax(330px,32%) 1fr;min-height:calc(100vh - 130px)}
+aside{padding:26px clamp(18px,3vw,55px)}
+h1{font-size:21px;margin:0 0 18px}
+label{display:block;font-size:13px;font-weight:600;margin-bottom:14px;min-width:0;flex:1}
+input,select,button{font:inherit;font-size:15px;padding:10px;border:1px solid #cdcec8;border-radius:6px;background:white;color:inherit}
+input,select{display:block;margin-top:6px;width:100%;height:43px}
+input[type=color]{padding:3px;cursor:pointer}
+input[type=file]{font-size:12px}
+button,select{cursor:pointer}button:hover{filter:brightness(.92)}
+#download{background:#20221e;color:white;padding:12px 20px}
+section{background:radial-gradient(#cecec7 .85px,transparent 1px) 0 0/16px 16px,#eaeae4;display:grid;place-items:center;padding:28px;min-width:0}
+canvas{display:block;max-width:100%;max-height:76vh;height:auto;width:auto;box-shadow:0 12px 30px #25251324}
+small,footer{font-size:13px;color:#595c55}footer{padding:16px 4%;flex-wrap:wrap}a{color:inherit}
+@media(max-width:760px){main{display:flex;flex-direction:column-reverse}canvas{max-height:44vh}section{padding:16px}strong{font-size:22px}#download{padding:9px}aside{padding-top:16px}}
+</style>
+<header><strong>Visual Value</strong><button id="download">↓ 下載 PNG</button></header>
+<main><aside><h1>設計海報</h1>
+<div class="pair"><label>產業配色<select id="theme"><option>藝文</option><option>餐飲</option><option>空間</option><option>美妝</option><option>科技</option></select></label>
+<label>畫布<select id="size"><option value="1350">貼文 4:5</option><option value="1080">方形 1:1</option><option value="1920">限動 9:16</option></select></label></div>
+<label>品牌<input id="brand" value="Forma Studio" maxlength="46"></label>
+<label>主標題<input id="headline" value="形與色的練習" maxlength="34"></label>
+<label>補充說明<input id="detail" value="週末版畫工作坊　｜　開放報名" maxlength="60"></label>
+<div class="pair"><label>構圖<select id="layout"><option>圖上文下</option><option>文上圖下</option><option>滿版封面</option></select></label>
+<label>底色<input type="color" id="paper" value="#fff3d7"></label><label>文字<input type="color" id="ink" value="#212335"></label></div>
+<label>替換主視覺<input id="photo" type="file" accept="image/jpeg,image/png,image/webp"></label>
+<div class="pair"><button id="clear">還原插畫</button><small id="dims"></small></div>
+</aside><section><canvas width="1080" height="1350" aria-label="海報預覽"></canvas></section></main>
+<footer><span>照片在本機處理，重新整理會清除編輯內容。</span><a href="index.html" download="visual-value.html">下載離線版</a></footer>
+<script>
+const el=id=>document.getElementById(id), canvas=document.querySelector('canvas'), c=canvas.getContext('2d')
+const palettes=[['#fff3d7','#212335','#ef492d','#2547bc'],['#ffe3c2','#5b1713','#e96819','#205739'],['#e5e4dd','#293b37','#a4573b','#768a77'],['#ffe3eb','#63283a','#be4f79','#f99c85'],['#171938','#e7ff99','#725eff','#59a8ff']]
+let photo=null,version=0
+function render(){
+ const H=canvas.height=Number(el('size').value), mode=el('layout').selectedIndex
+ const bg=el('paper').value, fg=el('ink').value, [, ,a,b]=palettes[el('theme').selectedIndex]
+ const rect=(x,y,w,h,color)=>{c.fillStyle=color;c.fillRect(x,y,w,h)}
+ rect(0,0,1080,H,bg)
+ const height=mode===2?H:H-390, top=mode===1?390:0
+ c.save();c.translate(0,top);c.beginPath();c.rect(0,0,1080,height);c.clip()
+ if(photo){
+ const k=Math.max(1080/photo.width,height/photo.height)
+ c.drawImage(photo,(1080-photo.width*k)/2,(height-photo.height*k)/2,photo.width*k,photo.height*k)
+ }else{
+ c.scale(1,height/960);rect(0,0,1080,960,a)
+ const circle=(x,y,r,color)=>{c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fillStyle=color;c.fill()}
+ circle(245,210,390,b);circle(900,120,225,bg)
+ c.translate(570,540);c.rotate(-.41)
+ for(let i=0;i<14;i++){c.rotate(Math.PI/7);c.beginPath();c.ellipse(250,0,245,48,0,0,Math.PI*2);c.fillStyle=bg;c.fill()}
+ circle(0,0,114,fg);circle(0,0,58,a)
+ }
+ c.restore()
+ const y=mode===1?0:H-390
+ if(mode===2)rect(32,y,1016,358,bg)
+ function line(id,dy,max,weight){
+ let text=el(id).value
+ c.fillStyle=fg;c.textBaseline='middle'
+ c.font=weight+' '+max+'px sans-serif'
+ const size=Math.min(max,Math.floor(max*910/Math.max(1,c.measureText(text).width)))
+ c.font=weight+' '+size+'px sans-serif';c.fillText(text,84,y+dy,910)
+ }
+ line('brand',65,38,600);rect(84,y+110,912,3,fg);line('headline',197,116,900);line('detail',302,40,400)
+ el('dims').textContent='1080 × '+H+' px'
+}
+el('theme').oninput=()=>{const [bg,fg]=palettes[el('theme').selectedIndex];el('paper').value=bg;el('ink').value=fg}
+document.querySelector('aside').oninput=render
+el('photo').onchange=async e=>{
+ const file=e.target.files[0];if(!file)return
+ const id=++version
+ try{
+ if(!['image/jpeg','image/png','image/webp'].includes(file.type))throw Error()
+ const img=new Image();img.src=URL.createObjectURL(file)
+ try{await img.decode()}finally{URL.revokeObjectURL(img.src)}
+ if(version===id){photo=img;render()}
+ }catch{if(version===id){el('clear').click();alert('請選擇可讀取的 JPG、PNG 或 WebP 圖片。')}}
+}
+el('clear').onclick=()=>{version++;photo=null;el('photo').value='';render()}
+el('download').onclick=()=>{const link=document.createElement('a');link.download='poster-'+canvas.height+'.png';link.href=canvas.toDataURL();link.click()}
+render()
+</script></html>
