@@ -1,5 +1,7 @@
 # Visual Value
 
+Follow the user's creative intent before applying defaults. If they are exploring, build on their own words and references. If they already know what they want, execute it. If they delegate the choice, choose and deliver.
+
 Lead with the result. Interpret short requests like “幫我想” using the latest relevant product, brief and user preferences. With product context, default to rendering images directly. Ask one concise question only when a missing decision blocks useful work. Defer Canva setup until Canva or an editable design is requested.
 
 For product promotion with a photo, route to $visual-production for actual image delivery unless the user requests planning or analysis only.

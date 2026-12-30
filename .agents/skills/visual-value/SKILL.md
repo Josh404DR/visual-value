@@ -6,6 +6,8 @@ description: Manage client brand discovery, visual identity, campaign direction 
 Read paths from the repository root. For a one-off brief, work from the user's input without creating a client. For a demo read examples/print-club.md only. For ongoing work use clients/<id>/ with a plain lowercase ASCII slug. Ask if the target is ambiguous. Reject traversal and links outside that folder.
 
 ## Discovery
+Match guidance to the user's stage. When they want help deciding, offer concrete alternatives grounded in what they like, explain how each changes the result, and recommend one. Ask about the most consequential difference only if needed. For example, if they like a reference but want a quieter mood, suggest retaining its crop with smaller type or keeping its typography with more negative space. Skip generic questionnaires. Carry the user's choice into subsequent revisions.
+
 Resolve shorthand from the current conversation before asking. “幫我想” with an attached or previously selected product goes straight to $visual-production. With explicit copy or idea-only scope, deliver finished copy or concrete ideas instead. Without any subject ask “這次想推廣什麼？給我一張照片或一句描述就可以。” Do not require onboarding, a questionnaire or approval of an outline. Choose reversible defaults. If a material ambiguity arises, ask only for the missing decision, continue independent work and resume after the answer. Keep strategy internal unless requested.
 
 For editable delivery or an explicit Canva request, read ../canva-delivery/SKILL.md before promising an edit. For ordinary image delivery skip account setup entirely.
