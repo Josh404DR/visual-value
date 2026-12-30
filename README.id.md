@@ -6,6 +6,20 @@ Kumpulan skill Codex sumber terbuka untuk konsultan merek, desainer, dan tim pem
 
 [Unduh ZIP](https://github.com/Josh404DR/visual-value/archive/refs/heads/main.zip) · [Berkontribusi](CONTRIBUTING.md) · [Pertanyaan dan saran](https://github.com/Josh404DR/visual-value/issues)
 
+## Mengembangkan desain dari referensi
+
+- **Reference Match** — Buat 1 gambar sesuai gaya referensi atau 2 untuk perbandingan
+- **Creative Exploration** — Jelajahi 8 gaya dalam gambar terpisah
+- **Campaign Series** — Kembangkan gaya pilihan menjadi 6 gambar secara bawaan, biasanya 6–12
+
+> $visual-value Foto 1 adalah produk saya. Tiru pencahayaan dari belakang pada foto 2. Buat 8 desain untuk feed Instagram. Jawab dalam bahasa Indonesia dan gunakan judul berbahasa Inggris.
+
+> Gabungkan pencahayaan desain 3 dengan tipografi desain 7 untuk 4 Instagram Story.
+
+**Pertanyaan untuk klien**
+
+Siapa target audiensnya dan tindakan apa yang Anda harapkan dari mereka? Mohon kirim foto produk, referensi beserta detail yang Anda sukai, platform, ukuran, jumlah desain, bahasa teks, materi wajib dan hal yang perlu dihindari.
+
 ## Mulai di sini
 
 Unduh dan ekstrak ZIP atau jalankan perintah berikut.

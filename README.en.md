@@ -6,6 +6,20 @@ Open-source Codex skills for brand consultants, designers and marketing teams. T
 
 [Download ZIP](https://github.com/Josh404DR/visual-value/archive/refs/heads/main.zip) · [Contribute](CONTRIBUTING.md) · [Questions and feedback](https://github.com/Josh404DR/visual-value/issues)
 
+## Design from a reference
+
+- **Reference Match** — Follow the reference in 1 image or compare 2
+- **Creative Exploration** — Explore 8 styles as separate images
+- **Campaign Series** — Extend a selected style into 6 images by default, typically 6–12
+
+> $visual-value Image 1 is the product. Use the backlighting in image 2 as inspiration. Make 8 Instagram feed designs. Reply in English and write the headlines in Indonesian.
+
+> Combine the lighting from 3 with the type from 7 for 4 Stories.
+
+**Ask the client**
+
+Who should see this and what should they do next? Please share product photos, references and what you like about them, plus the channel, size, quantity, copy language, required assets and anything to avoid.
+
 ## Quick start
 
 Download and extract the ZIP, or run these commands.
