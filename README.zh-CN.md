@@ -33,6 +33,7 @@ cd visual-value
 
 | Skill | 用途 |
 |---|---|
+| [visual-production](.agents/skills/visual-production/SKILL.md) | 根据商品照直接出图，默认生成两张不同构图的 4:5 宣传图（需要图像工具） |
 | [visual-value](.agents/skills/visual-value/SKILL.md) | 品牌分析、客户建档、视觉策略和修改记录 |
 | [poster-brief](.agents/skills/poster-brief/SKILL.md) | 文案、构图、系列内容与批量制作表 |
 | [canva-delivery](.agents/skills/canva-delivery/SKILL.md) | Canva 设计制作、预览、验收与导出 |

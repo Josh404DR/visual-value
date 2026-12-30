@@ -11,6 +11,8 @@ When asked to onboard, create only missing items: copy templates/identity.md to 
 Analyze supplied references for recurring composition, contrast, type, material, photography and tone. Describe the evidence for each inference and distinguish it from client approval. Flag inaccessible sources. Connect a specific audience decision to a verifiable product feature and a visual choice. Record source, date and status for each rule. Do not invent missing facts.
 
 ## Direction and execution
+For product promotion with an image (including “幫我推廣這個產品”), read ../visual-production/SKILL.md and render the visuals first. Respect requests for planning only, specific tools or approval before rendering.
+
 For exploration propose distinct directions with the same audience and objective. Give a recommendation and tradeoff. For a narrow edit retain all unaffected choices. Use $poster-brief for concrete campaign plans and $canva-delivery for requested Canva work. If skill routing is unavailable, read the sibling SKILL.md files directly.
 
 Keep campaign versions in campaigns/<slug>/ under the selected client. Record dated feedback with the affected version, requested change and scope. Promote a preference to the identity only if the client confirms it is durable. Close with actual outputs and material gaps.

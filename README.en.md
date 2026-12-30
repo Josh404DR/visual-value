@@ -33,6 +33,7 @@ Put approved photos in `clients/oak-room/assets/` and reference work in `clients
 
 | Skill | Purpose |
 |---|---|
+| [visual-production](.agents/skills/visual-production/SKILL.md) | Create two distinct 4:5 ads from a product photo by default. Requires an image tool. |
 | [visual-value](.agents/skills/visual-value/SKILL.md) | Brand analysis, onboarding, visual strategy and revision history |
 | [poster-brief](.agents/skills/poster-brief/SKILL.md) | Copy, composition, content series and batch planning |
 | [canva-delivery](.agents/skills/canva-delivery/SKILL.md) | Canva production, previews, review and export |

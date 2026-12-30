@@ -33,6 +33,7 @@ Simpan foto yang boleh digunakan di `clients/oak-room/assets/` dan karya referen
 
 | Skill | Fungsi |
 |---|---|
+| [visual-production](.agents/skills/visual-production/SKILL.md) | Secara bawaan, buat dua iklan 4:5 dengan komposisi berbeda dari foto produk. Memerlukan alat gambar. |
 | [visual-value](.agents/skills/visual-value/SKILL.md) | Analisis merek, profil klien, strategi visual, dan riwayat revisi |
 | [poster-brief](.agents/skills/poster-brief/SKILL.md) | Naskah, komposisi, seri konten, dan tabel produksi |
 | [canva-delivery](.agents/skills/canva-delivery/SKILL.md) | Pembuatan desain di Canva, pratinjau, pemeriksaan, dan ekspor |

@@ -33,6 +33,7 @@ cd visual-value
 
 | Skill | 用途 |
 |---|---|
+| [visual-production](.agents/skills/visual-production/SKILL.md) | 商品写真から構図の異なる4:5の広告画像を標準で2枚制作（画像ツールが必要） |
 | [visual-value](.agents/skills/visual-value/SKILL.md) | ブランド分析、顧客登録、ビジュアル戦略、修正履歴 |
 | [poster-brief](.agents/skills/poster-brief/SKILL.md) | コピー、構図、シリーズ企画、制作一覧 |
 | [canva-delivery](.agents/skills/canva-delivery/SKILL.md) | Canva での制作、プレビュー、検収、書き出し |
