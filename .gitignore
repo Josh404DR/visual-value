@@ -1,0 +1,5 @@
+/clients/
+/outputs/
+.env
+.env.*
+*.log

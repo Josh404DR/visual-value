@@ -1,7 +1,8 @@
-# 一起改進 Visual Value
+# 參與 Visual Value
 
-Fork 本專案，建立分支並修改 index.html。網站只有一個檔案，無需套件安裝。新增配色時請同步增加 theme 選項和 palettes 對應的底色、字色與兩個插畫色。
+歡迎透過 [Issues](https://github.com/Josh404DR/visual-value/issues) 分享使用情境、預期結果與實際差異。請移除客戶名稱、連結、素材與憑證。
 
-在桌機與窄螢幕檢查文字對比、三種構圖、照片替換與還原。確認三種 PNG 分別為 1080 × 1350、1080 × 1080、1080 × 1920。離線開啟也應可操作。
-
-提交 PR 到 main，說明使用情境、變更與測試結果。只提交可按 MIT 發布的原創或已授權內容，截圖請使用虛構資料。維護者審核後合併。
+1. Fork 專案並從 main 建立分支。
+2. 在 industries/ 補充產業指南，或在 .agents/skills/ 改進 Skill。新增 Skill 時保留 name 與 description，並更新 README。
+3. 用虛構資料測試。可用 examples/print-club.md 確認產出恰好三張圖卡，沒有虛構日期或價格。沒有 Canva 時應說明未完成的設計操作。
+4. 檢查 git diff --cached，只提交可依 MIT 授權分享的內容。開 PR 至 main，附上測試提示、觀察結果與限制。

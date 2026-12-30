@@ -1,8 +1,10 @@
 ---
 name: poster-brief
-description: Prepare concise copy and layout choices for the Visual Value browser poster editor using a campaign goal, audience or product description.
+description: Turn an audience, product and campaign goal into an actionable visual brief, social content calendar or structured production batch.
 ---
 
-Identify the intended viewer and the single action they should take. Use the requested language. Give each proposed direction as a set of editor fields: brand (46 characters), headline (34), detail (60), palette, composition and aspect ratio. Prefer much shorter lines for phone readability. Use only supplied facts and flag missing details separately.
+Use the current request and selected brand evidence. Work without a brand file for standalone requests. Establish the desired action, channel, copy language and any fixed wording. Label proposed sizes or assumptions. Never invent prices, claims, dates, testimonials or availability.
 
-Choose one palette from arts, food, interiors, beauty or technology, or give custom text and background colors. Choose art above, art below or full bleed with an inset caption. Use 4:5, square or 9:16. Explain which part of the image must survive center cropping. Suggest the built-in artwork when no usable photo is available. Do not claim a PNG exists unless exported.
+For one design give final copy, reading order, focal subject, image crop, text placement, contrast and a specific action. Explain why this fits the audience. For a series distribute the requested count across distinct audience questions. Vary the composition without losing brand recognition.
+
+For batches use templates/production.csv from the repository root. Write one row per deliverable with a unique key. Quote commas and line breaks correctly. Keep missing information blank and list blockers per key. Check counts, repeated keys, positive dimensions, source assets and exact fixed wording. Do not call a plan a finished design.
